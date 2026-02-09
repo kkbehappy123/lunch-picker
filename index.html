@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今天中午吃什么</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-live="polite">
+      <p class="eyebrow">Lunch Picker</p>
+      <h1 class="title">今天中午吃什么</h1>
+      <figure class="dish-figure">
+        <img id="dishImage" class="dish-image" alt="当前推荐菜品配图">
+      </figure>
+      <p id="todayLabel" class="today-label"></p>
+      <p id="result" class="result">加载中...</p>
+      <div class="actions">
+        <button id="btnDaily" type="button">今日推荐</button>
+        <button id="btnRandom" type="button">重抽一次</button>
+      </div>
+    </section>
+
+    <section class="history-card">
+      <h2>最近记录</h2>
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
